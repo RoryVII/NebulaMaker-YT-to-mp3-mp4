@@ -11,6 +11,12 @@ Tired of sketchy websites and bloated converters just to save a song or video? *
 
 ---
 
+### 🖥️ App Preview
+
+![Nebula Maker App Preview](image.png)
+
+---
+
 ### ✨ Features
 
 - 🎵 **MP3 Audio & 🎬 MP4 Video** — Craft crisp audio up to **320 kbps** or high-definition video from **360p up to 4K (2160p)**.
