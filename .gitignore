@@ -1,0 +1,26 @@
+# Sensitive User Session Cookies (NEVER commit these!)
+cookies.txt
+youtube_cookies.txt
+*cookies*.txt
+
+# PyInstaller Build Outputs & Bundled Binaries
+build/
+dist/
+*.spec
+ffmpeg.exe
+ffprobe.exe
+deno.exe
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
